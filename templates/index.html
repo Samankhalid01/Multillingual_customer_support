@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multilingual Support AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+            --text-color: #ffffff;
+            --card-bg: rgba(255, 255, 255, 0.05);
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Outfit', sans-serif;
+            background: #0f172a;
+            color: var(--text-color);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        /* Background blobs */
+        .blob {
+            position: absolute;
+            filter: blur(80px);
+            z-index: -1;
+            opacity: 0.6;
+        }
+
+        .blob-1 {
+            top: -10%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: #764ba2;
+            border-radius: 50%;
+        }
+
+        .blob-2 {
+            bottom: -10%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: #667eea;
+            border-radius: 50%;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin-top: 50px;
+            margin-bottom: 50px;
+            z-index: 1;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin: 0;
+            background: linear-gradient(to right, #fff, #a5b4fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 600;
+        }
+
+        p.subtitle {
+            color: #94a3b8;
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .main-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Input Section */
+        .card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #cbd5e1;
+            font-weight: 600;
+        }
+
+        textarea,
+        input {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 15px;
+            color: #fff;
+            font-family: 'Outfit', sans-serif;
+            font-size: 1rem;
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+        }
+
+        textarea:focus,
+        input:focus {
+            outline: none;
+            border-color: #818cf8;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: var(--primary-gradient);
+            border: none;
+            border-radius: 10px;
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.3s, transform 0.2s;
+        }
+
+        button:hover {
+            opacity: 0.9;
+            transform: scale(1.02);
+        }
+
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        /* Result Section */
+        .result-item {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .result-item:last-child {
+            border-bottom: none;
+        }
+
+        .label-small {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #94a3b8;
+            margin-bottom: 5px;
+        }
+
+        .value-large {
+            font-size: 1.1rem;
+            color: #fff;
+            line-height: 1.5;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .badge-positive {
+            background: rgba(34, 197, 94, 0.2);
+            color: #4ade80;
+        }
+
+        .badge-negative {
+            background: rgba(239, 68, 68, 0.2);
+            color: #f87171;
+        }
+
+        .badge-neutral {
+            background: rgba(148, 163, 184, 0.2);
+            color: #cbd5e1;
+        }
+
+        .badge-cat {
+            background: rgba(99, 102, 241, 0.2);
+            color: #a5b4fc;
+        }
+
+        /* Loading Spinner */
+        .loader {
+            display: none;
+            border: 3px solid rgba(255, 255, 255, 0.1);
+            border-top: 3px solid #fff;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* History Section */
+        .history-section {
+            margin-top: 50px;
+        }
+
+        .history-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-content {
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            backdrop-filter: blur(20px);
+            margin: 15% auto;
+            padding: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            width: 80%;
+            max-width: 500px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #fff;
+        }
+
+        .close {
+            color: #aaa;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .close:hover {
+            color: #fff;
+        }
+
+        .modal-body {
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+
+        .error-icon {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="container">
+        <header>
+            <h1>Support AI Dashboard</h1>
+            <p class="subtitle">Multilingual Intelligence & Automation</p>
+        </header>
+
+        <div class="main-grid">
+            <!-- Input Column -->
+            <div class="card">
+                <h2 style="margin-top: 0; margin-bottom: 20px;">New Ticket</h2>
+                <div class="input-group">
+                    <label>Customer Name</label>
+                    <input type="text" id="customerName" placeholder="e.g. Maria Garcia" value="Guest">
+                </div>
+                <div class="input-group">
+                    <label>Message</label>
+                    <textarea id="messageInput" rows="6"
+                        placeholder="Type a message in any language... (e.g. 'Necesito ayuda con mi factura')"></textarea>
+                </div>
+                <button onclick="processMessage()" id="submitBtn">
+                    <span id="btnText">Analyze & Respond</span>
+                    <div class="loader" id="loader"></div>
+                </button>
+            </div>
+
+            <!-- Output Column -->
+            <div class="card" id="resultCard" style="opacity: 0.5; pointer-events: none;">
+                <h2 style="margin-top: 0; margin-bottom: 20px;">AI Analysis</h2>
+
+                <div class="result-item">
+                    <div class="label-small">Detected Language</div>
+                    <div class="value-large" id="resLang">-</div>
+                </div>
+
+                <div class="result-item">
+                    <div class="label-small">English Translation</div>
+                    <div class="value-large" id="resTranslation" style="font-style: italic; color: #e2e8f0;">-</div>
+                </div>
+
+                <div class="result-item" style="display: flex; gap: 20px;">
+                    <div>
+                        <div class="label-small">Sentiment</div>
+                        <div id="resSentiment">-</div>
+                    </div>
+                    <div>
+                        <div class="label-small">Category</div>
+                        <div id="resCategory">-</div>
+                    </div>
+                </div>
+
+                <div class="result-item">
+                    <div class="label-small">AI Response</div>
+                    <div class="value-large" id="resResponse" style="color: #818cf8;">-</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent History -->
+        <div class="history-section">
+            <h3>Recent Activity</h3>
+            <div id="historyList">
+                <!-- History items will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Error Modal -->
+    <div id="errorModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title">⚠️ Error</div>
+                <span class="close" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body" id="errorMessage">
+                Something went wrong. Please try again.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showError(message) {
+            document.getElementById('errorMessage').innerText = message;
+            document.getElementById('errorModal').style.display = 'block';
+        }
+
+        function closeModal() {
+            document.getElementById('errorModal').style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function (event) {
+            const modal = document.getElementById('errorModal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+
+        async function processMessage() {
+            const name = document.getElementById('customerName').value;
+            const message = document.getElementById('messageInput').value;
+            const btn = document.getElementById('submitBtn');
+            const loader = document.getElementById('loader');
+            const btnText = document.getElementById('btnText');
+            const resultCard = document.getElementById('resultCard');
+
+            if (!message) {
+                showError("Please enter a message!");
+                return;
+            }
+
+            // UI Loading State
+            btn.disabled = true;
+            btnText.style.display = 'none';
+            loader.style.display = 'block';
+            resultCard.style.opacity = '0.5';
+
+            try {
+                const response = await fetch('/process', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ customer_name: name, message: message })
+                });
+
+                const data = await response.json();
+
+                if (data.error) {
+                    showError('Processing Error: ' + data.error);
+                } else {
+                    // Update UI with results
+                    document.getElementById('resLang').innerText = data.detected_language.toUpperCase();
+                    document.getElementById('resTranslation').innerText = data.translated_message;
+
+                    // Sentiment Badge
+                    const sent = data.sentiment;
+                    let sentClass = 'badge-neutral';
+                    if (sent === 'positive' || sent === 'LABEL_2') sentClass = 'badge-positive';
+                    if (sent === 'negative' || sent === 'LABEL_0') sentClass = 'badge-negative';
+                    if (sent === 'neutral' || sent === 'LABEL_1') sentClass = 'badge-neutral';
+                    document.getElementById('resSentiment').innerHTML = `<span class="badge ${sentClass}">${sent}</span>`;
+
+                    // Category Badge
+                    document.getElementById('resCategory').innerHTML = `<span class="badge badge-cat">${data.issue_category}</span>`;
+
+                    document.getElementById('resResponse').innerText = data.ai_response;
+
+                    resultCard.style.opacity = '1';
+                    resultCard.style.pointerEvents = 'auto';
+                    loadHistory(); // Refresh history
+                }
+
+            } catch (e) {
+                console.error(e);
+                showError("Failed to connect to server. Make sure the Flask server is running.");
+            } finally {
+                btn.disabled = false;
+                btnText.style.display = 'block';
+                loader.style.display = 'none';
+            }
+        }
+
+        async function loadHistory() {
+            try {
+                const res = await fetch('/history');
+                const data = await res.json();
+                const list = document.getElementById('historyList');
+                list.innerHTML = '';
+
+                data.forEach(item => {
+                    const div = document.createElement('div');
+                    div.className = 'history-card';
+                    div.innerHTML = `
+                        <div>
+                            <div style="font-weight: bold; color: #fff;">${item.customer_name}</div>
+                            <div style="font-size: 0.9rem; color: #94a3b8;">${item.original_message.substring(0, 50)}...</div>
+                        </div>
+                        <div class="badge badge-cat" style="font-size: 0.8rem;">${item.issue_category}</div>
+                    `;
+                    list.appendChild(div);
+                });
+            } catch (e) {
+                console.log("Could not load history");
+            }
+        }
+
+        // Load history on start
+        loadHistory();
+    </script>
+</body>
+
+</html>

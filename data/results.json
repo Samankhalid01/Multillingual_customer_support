@@ -1,0 +1,142 @@
+[
+    {
+        "customer_name": "javeria",
+        "original_message": "Necesito ayuda con mi factura, el precio es incorrecto.",
+        "detected_language": "es",
+        "translated_message": "Necesito ayuda con mi factura, el precio es incorrecto.",
+        "sentiment": "unknown",
+        "issue_category": "general",
+        "ai_response": "[Auto-Reply] How can I help you today?",
+        "timestamp": "2025-01-01 10:00:00"
+    },
+    {
+        "customer_name": "fatima",
+        "original_message": "L’application plante quand j’essaie de me connecter.",
+        "detected_language": "fr",
+        "translated_message": "L’application plante quand j’essaie de me connecter.",
+        "sentiment": "unknown",
+        "issue_category": "general",
+        "ai_response": "[Auto-Reply] How can I help you today?",
+        "timestamp": "2025-01-01 10:05:00"
+    },
+    {
+        "customer_name": "hello",
+        "original_message": "How do I reset my password?",
+        "detected_language": "en",
+        "translated_message": "How do I reset my password?",
+        "sentiment": "unknown",
+        "issue_category": "technical",
+        "ai_response": "[Auto-Reply] I'm sorry you're facing technical issues. Could you please describe what happened right before the error?",
+        "timestamp": "2025-01-01 10:15:00"
+    },
+    {
+        "customer_name": " User",
+        "original_message": "Necesito ayuda con mi factura.",
+        "detected_language": "es",
+        "translated_message": "Necesito ayuda con mi factura.",
+        "sentiment": "unknown",
+        "issue_category": "general",
+        "ai_response": "[Auto-Reply] How can I help you today?",
+        "timestamp": "2025-12-03 16:19:38"
+    },
+    {
+        "customer_name": "Samman",
+        "original_message": "Failed to connect to server. Make sure the Flask server is running.",
+        "detected_language": "en",
+        "translated_message": "Failed to connect to server. Make sure the Flask server is running.",
+        "sentiment": "unknown",
+        "issue_category": "technical",
+        "ai_response": "[Auto-Reply] I'm sorry you're facing technical issues. Could you please describe what happened right before the error?",
+        "timestamp": "2025-12-03 17:52:31"
+    },
+    {
+        "customer_name": "abdul raheem",
+        "original_message": "hello , i am facing an issue while connecting mcp help me through it",
+        "detected_language": "en",
+        "translated_message": "hello , i am facing an issue while connecting mcp help me through it",
+        "sentiment": "negative",
+        "issue_category": "general",
+        "ai_response": "[Auto-Reply] I apologize for the inconvenience. How can I help you today?",
+        "timestamp": "2025-12-03 18:29:21"
+    },
+    {
+        "customer_name": "samann",
+        "original_message": "i am not satisfied with your responses",
+        "detected_language": "en",
+        "translated_message": "i am not satisfied with your responses",
+        "sentiment": "negative",
+        "issue_category": "general",
+        "ai_response": "[Auto-Reply] I apologize for the inconvenience. How can I help you today?",
+        "timestamp": "2025-12-03 18:29:48"
+    },
+    {
+        "customer_name": "sara",
+        "original_message": "the debugging is done by your responses thanks gpt",
+        "detected_language": "en",
+        "translated_message": "the debugging is done by your responses thanks gpt",
+        "sentiment": "positive",
+        "issue_category": "technical",
+        "ai_response": "[Auto-Reply] I'm sorry you're facing technical issues. Could you please describe what happened right before the error?",
+        "timestamp": "2025-12-03 18:30:33"
+    },
+    {
+        "customer_name": "Saman Khalid",
+        "original_message": "L’application plante quand j’essaie de me connecter.”",
+        "detected_language": "fr",
+        "translated_message": "L’application plante quand j’essaie de me connecter.”",
+        "sentiment": "positive",
+        "issue_category": "general",
+        "ai_response": "[Auto-Reply] How can I help you today?",
+        "timestamp": "2025-12-03 18:31:11"
+    },
+    {
+        "customer_name": "mariaa",
+        "original_message": "“Necesito ayuda con mi factura, el precio es incorrecto.”",
+        "detected_language": "es",
+        "translated_message": "“Necesito ayuda con mi factura, el precio es incorrecto.”",
+        "sentiment": "negative",
+        "issue_category": "general",
+        "ai_response": "[Auto-Reply] I apologize for the inconvenience. How can I help you today?",
+        "timestamp": "2025-12-03 18:31:37"
+    },
+    {
+        "customer_name": "Guest",
+        "original_message": "Necesito ayuda con mi factura, el precio es incorrecto.",
+        "detected_language": "es",
+        "translated_message": "Necesito ayuda con mi factura, el precio es incorrecto.",
+        "sentiment": "negative",
+        "issue_category": "general",
+        "ai_response": "[Auto-Reply] I apologize for the inconvenience. How can I help you today?",
+        "timestamp": "2025-12-03 18:41:57"
+    },
+    {
+        "customer_name": "Guest",
+        "original_message": "Necesito ayuda con mi factura, el precio es incorrecto.",
+        "detected_language": "es",
+        "translated_message": "Necesito ayuda con mi factura, el precio es incorrecto.",
+        "sentiment": "negative",
+        "issue_category": "general",
+        "ai_response": "[Auto-Reply] I apologize for the inconvenience. How can I help you today?",
+        "timestamp": "2025-12-03 18:42:00"
+    },
+    {
+        "customer_name": "Guest",
+        "original_message": "Necesito ayuda con mi factura, el precio es incorrecto.",
+        "detected_language": "es",
+        "translated_message": "Necesito ayuda con mi factura, el precio es incorrecto.",
+        "sentiment": "negative",
+        "issue_category": "general",
+        "ai_response": "[Auto-Reply] I apologize for the inconvenience. How can I help you today?",
+        "timestamp": "2025-12-03 18:42:01"
+    },
+    {
+        "customer_name": "Guest",
+        "original_message": "Necesito ayuda con mi factura, el precio es incorrecto.",
+        "detected_language": "es",
+        "translated_message": "Necesito ayuda con mi factura, el precio es incorrecto.",
+        "sentiment": "negative",
+        "issue_category": "general",
+        "ai_response": "[Auto-Reply] I apologize for the inconvenience. How can I help you today?",
+        "timestamp": "2025-12-03 18:43:17"
+    }
+]

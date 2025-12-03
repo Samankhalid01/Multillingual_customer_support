@@ -1,0 +1,643 @@
+2025-12-03 15:15:15,693 - INFO - Initializing Support Pipeline...
+2025-12-03 15:15:15,704 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 15:15:25,192 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-03 15:23:53,244 - INFO - Initializing Support Pipeline...
+2025-12-03 15:23:53,245 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 15:23:53,247 - ERROR - Failed to load translation model: name 'os' is not defined
+2025-12-03 15:23:53,247 - INFO - Loading sentiment model: cardiffnlp/twitter-roberta-base-sentiment-latest...
+2025-12-03 15:23:53,249 - ERROR - Failed to load sentiment model: name 'os' is not defined
+2025-12-03 15:23:53,251 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 15:23:53,251 - INFO - Pipeline initialized.
+2025-12-03 15:23:53,343 - INFO - Processing message from Juan...
+2025-12-03 15:23:55,972 - INFO - Detected language: es
+2025-12-03 15:23:55,976 - ERROR - Translation failed for text: Necesito ayuda con mi factura, el precio es incorrecto.: 'NoneType' object is not callable
+2025-12-03 15:23:55,976 - ERROR - Sentiment analysis failed for: Necesito ayuda con mi factura, el precio es incorrecto.: 'NoneType' object is not callable
+2025-12-03 15:23:55,982 - INFO - Classified 'Necesito ayuda con mi factura, el precio es incorrecto.' as general
+2025-12-03 15:23:55,984 - INFO - Results saved to data/results.json
+2025-12-03 15:23:55,998 - INFO - Results saved to data/results.csv
+2025-12-03 15:23:56,002 - INFO - Processing message from Pierre...
+2025-12-03 15:23:56,015 - INFO - Detected language: fr
+2025-12-03 15:23:56,021 - ERROR - Translation failed for text: L�application plante quand j�essaie de me connecter.: 'NoneType' object is not callable
+2025-12-03 15:23:56,026 - ERROR - Sentiment analysis failed for: L�application plante quand j�essaie de me connecter.: 'NoneType' object is not callable
+2025-12-03 15:23:56,026 - INFO - Classified 'L�application plante quand j�essaie de me connecter.' as general
+2025-12-03 15:23:56,048 - INFO - Results saved to data/results.json
+2025-12-03 15:23:56,054 - INFO - Results saved to data/results.csv
+2025-12-03 15:23:56,054 - INFO - Processing message from Ali...
+2025-12-03 15:23:56,058 - INFO - Detected language: ur
+2025-12-03 15:23:56,060 - ERROR - Pipeline processing failed: 'charmap' codec can't encode characters in position 51-54: character maps to <undefined>
+2025-12-03 15:23:56,061 - INFO - Processing message from John...
+2025-12-03 15:23:56,093 - INFO - Detected language: en
+2025-12-03 15:23:56,099 - ERROR - Sentiment analysis failed for: How do I reset my password?: 'NoneType' object is not callable
+2025-12-03 15:23:56,101 - INFO - Classified 'How do I reset my password?' as technical
+2025-12-03 15:23:56,128 - INFO - Results saved to data/results.json
+2025-12-03 15:23:56,136 - INFO - Results saved to data/results.csv
+2025-12-03 16:19:37,773 - INFO - Initializing Support Pipeline...
+2025-12-03 16:19:37,774 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 16:19:37,775 - ERROR - Failed to load translation model: name 'os' is not defined
+2025-12-03 16:19:37,775 - INFO - Loading sentiment model: cardiffnlp/twitter-roberta-base-sentiment-latest...
+2025-12-03 16:19:37,777 - ERROR - Failed to load sentiment model: name 'os' is not defined
+2025-12-03 16:19:37,778 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 16:19:37,778 - INFO - Pipeline initialized.
+2025-12-03 16:19:37,779 - INFO - Processing message from Manual User...
+2025-12-03 16:19:38,581 - INFO - Detected language: es
+2025-12-03 16:19:38,581 - ERROR - Translation failed for text: Necesito ayuda con mi factura.: 'NoneType' object is not callable
+2025-12-03 16:19:38,583 - ERROR - Sentiment analysis failed for: Necesito ayuda con mi factura.: 'NoneType' object is not callable
+2025-12-03 16:19:38,583 - INFO - Classified 'Necesito ayuda con mi factura.' as general
+2025-12-03 16:19:38,584 - INFO - Results saved to data/results.json
+2025-12-03 16:19:38,596 - INFO - Results saved to data/results.csv
+2025-12-03 16:30:43,862 - INFO - Initializing Support Pipeline...
+2025-12-03 16:30:43,863 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 16:30:43,865 - ERROR - Failed to load translation model: name 'os' is not defined
+2025-12-03 16:30:43,866 - INFO - Loading sentiment model: cardiffnlp/twitter-roberta-base-sentiment-latest...
+2025-12-03 16:30:43,867 - ERROR - Failed to load sentiment model: name 'os' is not defined
+2025-12-03 16:30:43,867 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 16:30:43,868 - INFO - Pipeline initialized.
+2025-12-03 16:30:43,940 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-03 16:30:43,941 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 16:30:43,949 - INFO -  * Restarting with stat
+2025-12-03 16:31:21,623 - INFO - Initializing Support Pipeline...
+2025-12-03 16:31:21,623 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 16:31:21,626 - ERROR - Failed to load translation model: name 'os' is not defined
+2025-12-03 16:31:21,627 - INFO - Loading sentiment model: cardiffnlp/twitter-roberta-base-sentiment-latest...
+2025-12-03 16:31:21,629 - ERROR - Failed to load sentiment model: name 'os' is not defined
+2025-12-03 16:31:21,630 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 16:31:21,631 - INFO - Pipeline initialized.
+2025-12-03 16:31:21,658 - WARNING -  * Debugger is active!
+2025-12-03 16:31:21,668 - INFO -  * Debugger PIN: 118-972-711
+2025-12-03 17:06:33,775 - INFO - 127.0.0.1 - - [03/Dec/2025 17:06:33] "GET / HTTP/1.1" 200 -
+2025-12-03 17:06:33,806 - INFO - 127.0.0.1 - - [03/Dec/2025 17:06:33] "GET / HTTP/1.1" 200 -
+2025-12-03 17:06:34,307 - INFO - 127.0.0.1 - - [03/Dec/2025 17:06:34] "GET /history HTTP/1.1" 200 -
+2025-12-03 17:06:34,323 - INFO - 127.0.0.1 - - [03/Dec/2025 17:06:34] "GET /history HTTP/1.1" 200 -
+2025-12-03 17:06:35,472 - INFO - 127.0.0.1 - - [03/Dec/2025 17:06:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-03 17:06:35,480 - INFO - 127.0.0.1 - - [03/Dec/2025 17:06:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-03 17:15:48,052 - INFO - Processing message from Saman Khalid...
+2025-12-03 17:15:48,774 - INFO - Detected language: ur
+2025-12-03 17:15:48,774 - ERROR - Pipeline processing failed: 'charmap' codec can't encode characters in position 51-54: character maps to <undefined>
+2025-12-03 17:15:48,781 - INFO - 127.0.0.1 - - [03/Dec/2025 17:15:48] "[35m[1mPOST /process HTTP/1.1[0m" 500 -
+2025-12-03 17:17:45,247 - INFO - Processing message from Saman Khalid...
+2025-12-03 17:17:45,249 - INFO - Detected language: ur
+2025-12-03 17:17:45,249 - ERROR - Pipeline processing failed: 'charmap' codec can't encode characters in position 51-54: character maps to <undefined>
+2025-12-03 17:17:45,249 - INFO - 127.0.0.1 - - [03/Dec/2025 17:17:45] "[35m[1mPOST /process HTTP/1.1[0m" 500 -
+2025-12-03 17:29:06,414 - INFO -  * Detected change in 'E:\\Multilingual_Customer_Support\\src\\translator.py', reloading
+2025-12-03 17:29:10,063 - INFO -  * Restarting with stat
+2025-12-03 17:29:24,157 - INFO - Initializing Support Pipeline...
+2025-12-03 17:29:24,158 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 17:29:26,021 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-03 17:31:19,740 - INFO - Initializing Support Pipeline...
+2025-12-03 17:31:19,740 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 17:31:20,821 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-03 17:34:33,637 - INFO - Initializing Support Pipeline...
+2025-12-03 17:34:33,637 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 17:34:58,620 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-03 17:35:01,111 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-03 17:35:14,781 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-03 17:35:18,845 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-03 17:35:32,851 - INFO - Translation model loaded successfully.
+2025-12-03 17:35:32,857 - INFO - Loading sentiment model: cardiffnlp/twitter-roberta-base-sentiment-latest...
+2025-12-03 17:35:33,657 - ERROR - Failed to load sentiment model: Your currently installed version of Keras is Keras 3, but this is not yet supported in Transformers. Please install the backwards-compatible tf-keras package with `pip install tf-keras`.
+2025-12-03 17:35:33,662 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 17:35:33,663 - INFO - Pipeline initialized.
+2025-12-03 17:35:34,020 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-03 17:35:34,023 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 17:35:34,044 - INFO -  * Restarting with stat
+2025-12-03 17:36:12,546 - INFO - Initializing Support Pipeline...
+2025-12-03 17:36:12,546 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 17:36:30,015 - INFO - Translation model loaded successfully.
+2025-12-03 17:36:30,016 - INFO - Loading sentiment model: cardiffnlp/twitter-roberta-base-sentiment-latest...
+2025-12-03 17:36:30,368 - ERROR - Failed to load sentiment model: Your currently installed version of Keras is Keras 3, but this is not yet supported in Transformers. Please install the backwards-compatible tf-keras package with `pip install tf-keras`.
+2025-12-03 17:36:30,368 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 17:36:30,369 - INFO - Pipeline initialized.
+2025-12-03 17:36:30,395 - WARNING -  * Debugger is active!
+2025-12-03 17:36:30,400 - INFO -  * Debugger PIN: 118-972-711
+2025-12-03 17:42:19,751 - INFO - 127.0.0.1 - - [03/Dec/2025 17:42:19] "GET / HTTP/1.1" 200 -
+2025-12-03 17:42:20,195 - INFO - 127.0.0.1 - - [03/Dec/2025 17:42:20] "GET /history HTTP/1.1" 200 -
+2025-12-03 17:45:11,498 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-03 17:47:30,711 - ERROR - Failed to load translation model: Could not load model facebook/nllb-200-distilled-600M with any of the following classes: (<class 'transformers.models.auto.modeling_auto.AutoModelForSeq2SeqLM'>, <class 'transformers.models.auto.modeling_tf_auto.TFAutoModelForSeq2SeqLM'>, <class 'transformers.models.m2m_100.modeling_m2m_100.M2M100ForConditionalGeneration'>). See the original errors:
+
+while loading with AutoModelForSeq2SeqLM, an error is thrown:
+Traceback (most recent call last):
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\pipelines\base.py", line 293, in infer_framework_load_model
+    model = model_class.from_pretrained(model, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\auto\auto_factory.py", line 604, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 4971, in from_pretrained
+    model = cls(config, *model_args, **model_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\m2m_100\modeling_m2m_100.py", line 1318, in __init__
+    self.model = M2M100Model(config)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\m2m_100\modeling_m2m_100.py", line 1184, in __init__
+    self.shared = M2M100ScaledWordEmbedding(vocab_size, config.d_model, padding_idx, embed_scale=embed_scale)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\m2m_100\modeling_m2m_100.py", line 93, in __init__
+    super().__init__(num_embeddings, embedding_dim, padding_idx)
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\sparse.py", line 169, in __init__
+    torch.empty((num_embeddings, embedding_dim), **factory_kwargs),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: [enforce fail at alloc_cpu.cpp:121] data. DefaultCPUAllocator: not enough memory: you tried to allocate 1049419776 bytes.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\pipelines\base.py", line 311, in infer_framework_load_model
+    model = model_class.from_pretrained(model, **fp32_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\auto\auto_factory.py", line 604, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 4971, in from_pretrained
+    model = cls(config, *model_args, **model_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\m2m_100\modeling_m2m_100.py", line 1318, in __init__
+    self.model = M2M100Model(config)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\m2m_100\modeling_m2m_100.py", line 1184, in __init__
+    self.shared = M2M100ScaledWordEmbedding(vocab_size, config.d_model, padding_idx, embed_scale=embed_scale)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\m2m_100\modeling_m2m_100.py", line 93, in __init__
+    super().__init__(num_embeddings, embedding_dim, padding_idx)
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\sparse.py", line 169, in __init__
+    torch.empty((num_embeddings, embedding_dim), **factory_kwargs),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: [enforce fail at alloc_cpu.cpp:121] data. DefaultCPUAllocator: not enough memory: you tried to allocate 1049419776 bytes.
+
+while loading with TFAutoModelForSeq2SeqLM, an error is thrown:
+Traceback (most recent call last):
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\pipelines\base.py", line 293, in infer_framework_load_model
+    model = model_class.from_pretrained(model, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\auto\auto_factory.py", line 607, in from_pretrained
+    raise ValueError(
+ValueError: Unrecognized configuration class <class 'transformers.models.m2m_100.configuration_m2m_100.M2M100Config'> for this kind of AutoModel: TFAutoModelForSeq2SeqLM.
+Model type should be one of BartConfig, BlenderbotConfig, BlenderbotSmallConfig, EncoderDecoderConfig, LEDConfig, MarianConfig, MBartConfig, MT5Config, PegasusConfig, T5Config.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\pipelines\base.py", line 311, in infer_framework_load_model
+    model = model_class.from_pretrained(model, **fp32_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\auto\auto_factory.py", line 607, in from_pretrained
+    raise ValueError(
+ValueError: Unrecognized configuration class <class 'transformers.models.m2m_100.configuration_m2m_100.M2M100Config'> for this kind of AutoModel: TFAutoModelForSeq2SeqLM.
+Model type should be one of BartConfig, BlenderbotConfig, BlenderbotSmallConfig, EncoderDecoderConfig, LEDConfig, MarianConfig, MBartConfig, MT5Config, PegasusConfig, T5Config.
+
+while loading with M2M100ForConditionalGeneration, an error is thrown:
+Traceback (most recent call last):
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\pipelines\base.py", line 293, in infer_framework_load_model
+    model = model_class.from_pretrained(model, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 4971, in from_pretrained
+    model = cls(config, *model_args, **model_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\m2m_100\modeling_m2m_100.py", line 1318, in __init__
+    self.model = M2M100Model(config)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\m2m_100\modeling_m2m_100.py", line 1184, in __init__
+    self.shared = M2M100ScaledWordEmbedding(vocab_size, config.d_model, padding_idx, embed_scale=embed_scale)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\m2m_100\modeling_m2m_100.py", line 93, in __init__
+    super().__init__(num_embeddings, embedding_dim, padding_idx)
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\sparse.py", line 169, in __init__
+    torch.empty((num_embeddings, embedding_dim), **factory_kwargs),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: [enforce fail at alloc_cpu.cpp:121] data. DefaultCPUAllocator: not enough memory: you tried to allocate 1049419776 bytes.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\pipelines\base.py", line 311, in infer_framework_load_model
+    model = model_class.from_pretrained(model, **fp32_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 4971, in from_pretrained
+    model = cls(config, *model_args, **model_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\m2m_100\modeling_m2m_100.py", line 1318, in __init__
+    self.model = M2M100Model(config)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\m2m_100\modeling_m2m_100.py", line 1184, in __init__
+    self.shared = M2M100ScaledWordEmbedding(vocab_size, config.d_model, padding_idx, embed_scale=embed_scale)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\m2m_100\modeling_m2m_100.py", line 93, in __init__
+    super().__init__(num_embeddings, embedding_dim, padding_idx)
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\sparse.py", line 169, in __init__
+    torch.empty((num_embeddings, embedding_dim), **factory_kwargs),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: [enforce fail at alloc_cpu.cpp:121] data. DefaultCPUAllocator: not enough memory: you tried to allocate 1049419776 bytes.
+
+
+
+2025-12-03 17:47:30,775 - INFO - Loading sentiment model: cardiffnlp/twitter-roberta-base-sentiment-latest...
+2025-12-03 17:47:32,202 - ERROR - Failed to load sentiment model: Your currently installed version of Keras is Keras 3, but this is not yet supported in Transformers. Please install the backwards-compatible tf-keras package with `pip install tf-keras`.
+2025-12-03 17:47:32,209 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 17:47:32,212 - INFO - Pipeline initialized.
+2025-12-03 17:47:32,600 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-03 17:47:32,601 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 17:47:32,624 - INFO -  * Restarting with stat
+2025-12-03 17:49:34,496 - INFO - Initializing Support Pipeline...
+2025-12-03 17:49:34,497 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 17:49:58,515 - INFO - Processing message from Saman Khalid...
+2025-12-03 17:50:00,856 - INFO - Detected language: ur
+2025-12-03 17:50:28,603 - INFO - Translation model loaded successfully.
+2025-12-03 17:50:28,603 - INFO - Loading sentiment model: cardiffnlp/twitter-roberta-base-sentiment-latest...
+2025-12-03 17:50:29,067 - ERROR - Failed to load sentiment model: Your currently installed version of Keras is Keras 3, but this is not yet supported in Transformers. Please install the backwards-compatible tf-keras package with `pip install tf-keras`.
+2025-12-03 17:50:29,074 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 17:50:29,074 - INFO - Pipeline initialized.
+2025-12-03 17:50:29,115 - WARNING -  * Debugger is active!
+2025-12-03 17:50:29,158 - INFO -  * Debugger PIN: 118-972-711
+2025-12-03 17:50:36,952 - INFO - Processing message from Saman Khalid...
+2025-12-03 17:50:37,562 - INFO - Detected language: ur
+2025-12-03 17:51:09,015 - INFO - Initializing Support Pipeline...
+2025-12-03 17:51:09,016 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 17:51:15,942 - INFO - Translation model loaded successfully.
+2025-12-03 17:51:15,942 - INFO - Loading sentiment model: cardiffnlp/twitter-roberta-base-sentiment-latest...
+2025-12-03 17:51:16,285 - ERROR - Failed to load sentiment model: Your currently installed version of Keras is Keras 3, but this is not yet supported in Transformers. Please install the backwards-compatible tf-keras package with `pip install tf-keras`.
+2025-12-03 17:51:16,285 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 17:51:16,286 - INFO - Pipeline initialized.
+2025-12-03 17:51:16,302 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-03 17:51:16,302 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 17:51:16,310 - INFO -  * Restarting with stat
+2025-12-03 17:51:27,320 - INFO - Initializing Support Pipeline...
+2025-12-03 17:51:27,321 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 17:51:36,402 - INFO - Translation model loaded successfully.
+2025-12-03 17:51:36,402 - INFO - Loading sentiment model: cardiffnlp/twitter-roberta-base-sentiment-latest...
+2025-12-03 17:51:36,846 - ERROR - Failed to load sentiment model: Your currently installed version of Keras is Keras 3, but this is not yet supported in Transformers. Please install the backwards-compatible tf-keras package with `pip install tf-keras`.
+2025-12-03 17:51:36,848 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 17:51:36,848 - INFO - Pipeline initialized.
+2025-12-03 17:51:36,870 - WARNING -  * Debugger is active!
+2025-12-03 17:51:36,880 - INFO -  * Debugger PIN: 118-972-711
+2025-12-03 17:51:37,108 - INFO - 127.0.0.1 - - [03/Dec/2025 17:51:37] "GET / HTTP/1.1" 200 -
+2025-12-03 17:51:37,498 - INFO - 127.0.0.1 - - [03/Dec/2025 17:51:37] "GET /history HTTP/1.1" 200 -
+2025-12-03 17:51:43,055 - INFO -  * Detected change in 'E:\\Multilingual_Customer_Support\\src\\translator.py', reloading
+2025-12-03 17:51:45,443 - INFO -  * Restarting with stat
+2025-12-03 17:52:18,041 - INFO - Initializing Support Pipeline...
+2025-12-03 17:52:18,041 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 17:52:30,797 - INFO - Translation model loaded successfully.
+2025-12-03 17:52:30,797 - INFO - Loading sentiment model: cardiffnlp/twitter-roberta-base-sentiment-latest...
+2025-12-03 17:52:31,196 - ERROR - Failed to load sentiment model: Your currently installed version of Keras is Keras 3, but this is not yet supported in Transformers. Please install the backwards-compatible tf-keras package with `pip install tf-keras`.
+2025-12-03 17:52:31,196 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 17:52:31,196 - INFO - Pipeline initialized.
+2025-12-03 17:52:31,201 - WARNING -  * Debugger is active!
+2025-12-03 17:52:31,207 - INFO -  * Debugger PIN: 118-972-711
+2025-12-03 17:52:31,224 - INFO - Processing message from Samman...
+2025-12-03 17:52:31,409 - INFO - Detected language: en
+2025-12-03 17:52:31,409 - ERROR - Sentiment analysis failed for: Failed to connect to server. Make sure the Flask server is running.: 'NoneType' object is not callable
+2025-12-03 17:52:31,409 - INFO - Classified 'Failed to connect to server. Make sure the Flask server is running.' as technical
+2025-12-03 17:52:31,411 - INFO - Results saved to data/results.json
+2025-12-03 17:52:31,416 - INFO - Results saved to data/results.csv
+2025-12-03 17:52:31,416 - INFO - 127.0.0.1 - - [03/Dec/2025 17:52:31] "POST /process HTTP/1.1" 200 -
+2025-12-03 17:52:31,451 - INFO - 127.0.0.1 - - [03/Dec/2025 17:52:31] "GET /history HTTP/1.1" 200 -
+2025-12-03 17:54:07,242 - INFO -  * Detected change in 'E:\\Multilingual_Customer_Support\\src\\sentiment_analyzer.py', reloading
+2025-12-03 17:54:08,711 - INFO -  * Restarting with stat
+2025-12-03 17:58:37,309 - INFO - Initializing Support Pipeline...
+2025-12-03 17:58:37,309 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 17:58:49,190 - INFO - Translation model loaded successfully.
+2025-12-03 17:58:49,192 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 17:58:50,121 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-03 17:59:24,291 - INFO - Sentiment model loaded successfully.
+2025-12-03 17:59:24,292 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 17:59:24,292 - INFO - Pipeline initialized.
+2025-12-03 17:59:24,363 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-03 17:59:24,364 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 17:59:24,373 - INFO -  * Restarting with stat
+2025-12-03 17:59:35,749 - INFO - Initializing Support Pipeline...
+2025-12-03 17:59:35,749 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 17:59:50,437 - INFO - Translation model loaded successfully.
+2025-12-03 17:59:50,437 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 17:59:51,756 - INFO - Sentiment model loaded successfully.
+2025-12-03 17:59:51,756 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 17:59:51,756 - INFO - Pipeline initialized.
+2025-12-03 17:59:51,757 - WARNING -  * Debugger is active!
+2025-12-03 17:59:51,768 - INFO -  * Debugger PIN: 118-972-711
+2025-12-03 17:59:51,794 - INFO - 127.0.0.1 - - [03/Dec/2025 17:59:51] "GET / HTTP/1.1" 200 -
+2025-12-03 17:59:51,799 - INFO - 127.0.0.1 - - [03/Dec/2025 17:59:51] "GET / HTTP/1.1" 200 -
+2025-12-03 17:59:51,803 - INFO - 127.0.0.1 - - [03/Dec/2025 17:59:51] "GET / HTTP/1.1" 200 -
+2025-12-03 17:59:53,056 - INFO - 127.0.0.1 - - [03/Dec/2025 17:59:53] "GET /history HTTP/1.1" 200 -
+2025-12-03 18:00:23,869 - INFO - Initializing Support Pipeline...
+2025-12-03 18:00:23,869 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 18:00:26,237 - ERROR - Failed to load translation model: 
+2025-12-03 18:00:26,242 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 18:00:27,502 - INFO - 127.0.0.1 - - [03/Dec/2025 18:00:27] "GET / HTTP/1.1" 200 -
+2025-12-03 18:00:27,724 - INFO - 127.0.0.1 - - [03/Dec/2025 18:00:27] "GET /history HTTP/1.1" 200 -
+2025-12-03 18:00:31,835 - ERROR - Failed to load sentiment model: Could not load model distilbert-base-uncased-finetuned-sst-2-english with any of the following classes: (<class 'transformers.models.auto.modeling_auto.AutoModelForSequenceClassification'>, <class 'transformers.models.distilbert.modeling_distilbert.DistilBertForSequenceClassification'>). See the original errors:
+
+while loading with AutoModelForSequenceClassification, an error is thrown:
+Traceback (most recent call last):
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\pipelines\base.py", line 293, in infer_framework_load_model
+    model = model_class.from_pretrained(model, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\auto\auto_factory.py", line 604, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 4925, in from_pretrained
+    with safe_open(checkpoint_files[0], framework="pt") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: The paging file is too small for this operation to complete. (os error 1455)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\pipelines\base.py", line 311, in infer_framework_load_model
+    model = model_class.from_pretrained(model, **fp32_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\auto\auto_factory.py", line 604, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 4925, in from_pretrained
+    with safe_open(checkpoint_files[0], framework="pt") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: The paging file is too small for this operation to complete. (os error 1455)
+
+while loading with DistilBertForSequenceClassification, an error is thrown:
+Traceback (most recent call last):
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\pipelines\base.py", line 293, in infer_framework_load_model
+    model = model_class.from_pretrained(model, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 4925, in from_pretrained
+    with safe_open(checkpoint_files[0], framework="pt") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: The paging file is too small for this operation to complete. (os error 1455)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\pipelines\base.py", line 311, in infer_framework_load_model
+    model = model_class.from_pretrained(model, **fp32_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Saman Khalid\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py", line 4925, in from_pretrained
+    with safe_open(checkpoint_files[0], framework="pt") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: The paging file is too small for this operation to complete. (os error 1455)
+
+
+
+2025-12-03 18:00:31,835 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 18:00:31,835 - INFO - Pipeline initialized.
+2025-12-03 18:00:31,924 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-03 18:00:31,925 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 18:00:31,936 - INFO -  * Restarting with stat
+2025-12-03 18:01:23,246 - INFO - Initializing Support Pipeline...
+2025-12-03 18:01:23,246 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 18:01:31,555 - INFO - Translation model loaded successfully.
+2025-12-03 18:01:31,555 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 18:01:44,690 - INFO - Processing message from samann...
+2025-12-03 18:01:45,298 - INFO - Detected language: ur
+2025-12-03 18:01:45,314 - ERROR - Pipeline processing failed: 'charmap' codec can't encode characters in position 51-53: character maps to <undefined>
+2025-12-03 18:01:45,314 - INFO - 127.0.0.1 - - [03/Dec/2025 18:01:45] "[35m[1mPOST /process HTTP/1.1[0m" 500 -
+2025-12-03 18:01:48,749 - INFO - Processing message from samann...
+2025-12-03 18:01:48,752 - INFO - Detected language: ur
+2025-12-03 18:01:48,754 - ERROR - Pipeline processing failed: 'charmap' codec can't encode characters in position 51-53: character maps to <undefined>
+2025-12-03 18:01:48,754 - INFO - 127.0.0.1 - - [03/Dec/2025 18:01:48] "[35m[1mPOST /process HTTP/1.1[0m" 500 -
+2025-12-03 18:04:06,121 - INFO - Initializing Support Pipeline...
+2025-12-03 18:04:06,122 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 18:04:14,376 - INFO - Translation model loaded successfully.
+2025-12-03 18:04:14,376 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 18:04:15,342 - INFO - Sentiment model loaded successfully.
+2025-12-03 18:04:15,342 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 18:04:15,342 - INFO - Pipeline initialized.
+2025-12-03 18:04:15,360 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-03 18:04:15,360 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 18:04:15,363 - INFO -  * Restarting with stat
+2025-12-03 18:05:54,187 - INFO - Initializing Support Pipeline...
+2025-12-03 18:05:54,187 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 18:06:14,087 - INFO - Translation model loaded successfully.
+2025-12-03 18:06:14,091 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 18:06:15,419 - INFO - Sentiment model loaded successfully.
+2025-12-03 18:06:15,419 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 18:06:15,419 - INFO - Pipeline initialized.
+2025-12-03 18:06:15,470 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-03 18:06:15,472 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 18:06:15,476 - INFO -  * Restarting with stat
+2025-12-03 18:13:17,201 - INFO - Initializing Support Pipeline...
+2025-12-03 18:13:17,201 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 18:13:31,842 - INFO - Translation model loaded successfully.
+2025-12-03 18:13:31,842 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 18:13:33,586 - INFO - Sentiment model loaded successfully.
+2025-12-03 18:13:33,588 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 18:13:33,588 - INFO - Pipeline initialized.
+2025-12-03 18:13:33,628 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-03 18:13:33,639 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 18:13:33,645 - INFO -  * Restarting with stat
+2025-12-03 18:14:16,853 - INFO - Initializing Support Pipeline...
+2025-12-03 18:14:16,864 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 18:14:59,811 - INFO - Translation model loaded successfully.
+2025-12-03 18:14:59,811 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 18:15:01,918 - INFO - Sentiment model loaded successfully.
+2025-12-03 18:15:01,918 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 18:15:01,918 - INFO - Pipeline initialized.
+2025-12-03 18:15:01,980 - WARNING -  * Debugger is active!
+2025-12-03 18:15:02,007 - INFO -  * Debugger PIN: 118-972-711
+2025-12-03 18:15:02,196 - INFO - 127.0.0.1 - - [03/Dec/2025 18:15:02] "GET / HTTP/1.1" 200 -
+2025-12-03 18:15:02,200 - INFO - 127.0.0.1 - - [03/Dec/2025 18:15:02] "GET / HTTP/1.1" 200 -
+2025-12-03 18:15:02,204 - INFO - 127.0.0.1 - - [03/Dec/2025 18:15:02] "GET / HTTP/1.1" 200 -
+2025-12-03 18:15:03,733 - INFO - 127.0.0.1 - - [03/Dec/2025 18:15:03] "GET /history HTTP/1.1" 200 -
+2025-12-03 18:17:34,317 - INFO - Processing message from samann...
+2025-12-03 18:17:37,347 - INFO - Detected language: ur
+2025-12-03 18:17:37,577 - ERROR - Pipeline processing failed: 'charmap' codec can't encode characters in position 51-53: character maps to <undefined>
+2025-12-03 18:17:37,592 - INFO - 127.0.0.1 - - [03/Dec/2025 18:17:37] "[35m[1mPOST /process HTTP/1.1[0m" 500 -
+2025-12-03 18:17:44,007 - INFO - Processing message from samann...
+2025-12-03 18:17:44,012 - INFO - Detected language: ur
+2025-12-03 18:17:44,018 - ERROR - Pipeline processing failed: 'charmap' codec can't encode characters in position 51-53: character maps to <undefined>
+2025-12-03 18:17:44,018 - INFO - 127.0.0.1 - - [03/Dec/2025 18:17:44] "[35m[1mPOST /process HTTP/1.1[0m" 500 -
+2025-12-03 18:17:48,333 - INFO - Processing message from samann...
+2025-12-03 18:17:48,352 - INFO - Detected language: ur
+2025-12-03 18:17:48,387 - ERROR - Pipeline processing failed: 'charmap' codec can't encode characters in position 51-53: character maps to <undefined>
+2025-12-03 18:17:48,387 - INFO - 127.0.0.1 - - [03/Dec/2025 18:17:48] "[35m[1mPOST /process HTTP/1.1[0m" 500 -
+2025-12-03 18:17:49,705 - INFO - Processing message from samann...
+2025-12-03 18:17:49,706 - INFO - Detected language: ur
+2025-12-03 18:17:49,717 - ERROR - Pipeline processing failed: 'charmap' codec can't encode characters in position 51-53: character maps to <undefined>
+2025-12-03 18:17:49,717 - INFO - 127.0.0.1 - - [03/Dec/2025 18:17:49] "[35m[1mPOST /process HTTP/1.1[0m" 500 -
+2025-12-03 18:24:07,843 - INFO -  * Detected change in 'E:\\Multilingual_Customer_Support\\src\\utils.py', reloading
+2025-12-03 18:24:22,393 - INFO -  * Restarting with stat
+2025-12-03 18:25:43,842 - ERROR - Unicode test error: یہ ایک اردو پیغام ہے — test
+2025-12-03 18:26:52,978 - INFO - Initializing Support Pipeline...
+2025-12-03 18:26:52,978 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 18:27:02,823 - INFO - Translation model loaded successfully.
+2025-12-03 18:27:02,823 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 18:27:04,982 - INFO - Sentiment model loaded successfully.
+2025-12-03 18:27:04,982 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 18:27:04,982 - INFO - Pipeline initialized.
+2025-12-03 18:27:05,023 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-03 18:27:05,023 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 18:27:05,035 - INFO -  * Restarting with stat
+2025-12-03 18:27:17,506 - ERROR - Unicode test error: یہ ایک اردو پیغام ہے — test
+2025-12-03 18:27:50,357 - INFO - Initializing Support Pipeline...
+2025-12-03 18:27:50,357 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 18:27:59,057 - INFO - Translation model loaded successfully.
+2025-12-03 18:27:59,073 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 18:28:01,298 - INFO - Sentiment model loaded successfully.
+2025-12-03 18:28:01,298 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 18:28:01,298 - INFO - Pipeline initialized.
+2025-12-03 18:28:01,314 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-03 18:28:01,314 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 18:28:01,319 - INFO -  * Restarting with stat
+2025-12-03 18:28:11,143 - INFO - Initializing Support Pipeline...
+2025-12-03 18:28:11,143 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 18:28:18,698 - INFO - Translation model loaded successfully.
+2025-12-03 18:28:18,698 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 18:28:20,452 - INFO - Sentiment model loaded successfully.
+2025-12-03 18:28:20,452 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 18:28:20,452 - INFO - Pipeline initialized.
+2025-12-03 18:28:20,472 - WARNING -  * Debugger is active!
+2025-12-03 18:28:20,479 - INFO -  * Debugger PIN: 118-972-711
+2025-12-03 18:28:27,223 - INFO - 127.0.0.1 - - [03/Dec/2025 18:28:27] "GET / HTTP/1.1" 200 -
+2025-12-03 18:28:27,905 - INFO - 127.0.0.1 - - [03/Dec/2025 18:28:27] "GET /history HTTP/1.1" 200 -
+2025-12-03 18:29:20,735 - INFO - Processing message from abdul raheem...
+2025-12-03 18:29:21,584 - INFO - Detected language: en
+2025-12-03 18:29:21,999 - INFO - Sentiment for 'hello , i am facing an issue while connecting mcp help me through it': negative (confidence: 0.98)
+2025-12-03 18:29:21,999 - INFO - Classified 'hello , i am facing an issue while connecting mcp help me through it' as general
+2025-12-03 18:29:21,999 - INFO - Results saved to data/results.json
+2025-12-03 18:29:22,033 - INFO - Results saved to data/results.csv
+2025-12-03 18:29:22,033 - INFO - 127.0.0.1 - - [03/Dec/2025 18:29:22] "POST /process HTTP/1.1" 200 -
+2025-12-03 18:29:22,098 - INFO - 127.0.0.1 - - [03/Dec/2025 18:29:22] "GET /history HTTP/1.1" 200 -
+2025-12-03 18:29:48,565 - INFO - Processing message from samann...
+2025-12-03 18:29:48,571 - INFO - Detected language: en
+2025-12-03 18:29:48,649 - INFO - Sentiment for 'i am not satisfied with your responses': negative (confidence: 1.00)
+2025-12-03 18:29:48,649 - INFO - Classified 'i am not satisfied with your responses' as general
+2025-12-03 18:29:48,649 - INFO - Results saved to data/results.json
+2025-12-03 18:29:48,664 - INFO - Results saved to data/results.csv
+2025-12-03 18:29:48,664 - INFO - 127.0.0.1 - - [03/Dec/2025 18:29:48] "POST /process HTTP/1.1" 200 -
+2025-12-03 18:29:48,728 - INFO - 127.0.0.1 - - [03/Dec/2025 18:29:48] "GET /history HTTP/1.1" 200 -
+2025-12-03 18:30:33,298 - INFO - Processing message from sara...
+2025-12-03 18:30:33,311 - INFO - Detected language: en
+2025-12-03 18:30:33,399 - INFO - Sentiment for 'the debugging is done by your responses thanks gpt': positive (confidence: 0.96)
+2025-12-03 18:30:33,399 - INFO - Classified 'the debugging is done by your responses thanks gpt' as technical
+2025-12-03 18:30:33,399 - INFO - Results saved to data/results.json
+2025-12-03 18:30:33,411 - INFO - Results saved to data/results.csv
+2025-12-03 18:30:33,411 - INFO - 127.0.0.1 - - [03/Dec/2025 18:30:33] "POST /process HTTP/1.1" 200 -
+2025-12-03 18:30:33,481 - INFO - 127.0.0.1 - - [03/Dec/2025 18:30:33] "GET /history HTTP/1.1" 200 -
+2025-12-03 18:31:10,998 - INFO - Processing message from Saman Khalid...
+2025-12-03 18:31:11,011 - INFO - Detected language: fr
+2025-12-03 18:31:11,028 - ERROR - Translation failed for text: L’application plante quand j’essaie de me connecter.”: NllbTokenizerFast has no attribute lang_code_to_id
+2025-12-03 18:31:11,111 - INFO - Sentiment for 'L’application plante quand j’essaie de me connecter.”': positive (confidence: 0.66)
+2025-12-03 18:31:11,111 - INFO - Classified 'L’application plante quand j’essaie de me connecter.”' as general
+2025-12-03 18:31:11,125 - INFO - Results saved to data/results.json
+2025-12-03 18:31:11,127 - INFO - Results saved to data/results.csv
+2025-12-03 18:31:11,127 - INFO - 127.0.0.1 - - [03/Dec/2025 18:31:11] "POST /process HTTP/1.1" 200 -
+2025-12-03 18:31:11,177 - INFO - 127.0.0.1 - - [03/Dec/2025 18:31:11] "GET /history HTTP/1.1" 200 -
+2025-12-03 18:31:37,538 - INFO - Processing message from mariaa...
+2025-12-03 18:31:37,551 - INFO - Detected language: es
+2025-12-03 18:31:37,555 - ERROR - Translation failed for text: “Necesito ayuda con mi factura, el precio es incorrecto.”: NllbTokenizerFast has no attribute lang_code_to_id
+2025-12-03 18:31:37,663 - INFO - Sentiment for '“Necesito ayuda con mi factura, el precio es incorrecto.”': negative (confidence: 0.97)
+2025-12-03 18:31:37,663 - INFO - Classified '“Necesito ayuda con mi factura, el precio es incorrecto.”' as general
+2025-12-03 18:31:37,675 - INFO - Results saved to data/results.json
+2025-12-03 18:31:37,679 - INFO - Results saved to data/results.csv
+2025-12-03 18:31:37,687 - INFO - 127.0.0.1 - - [03/Dec/2025 18:31:37] "POST /process HTTP/1.1" 200 -
+2025-12-03 18:31:37,760 - INFO - 127.0.0.1 - - [03/Dec/2025 18:31:37] "GET /history HTTP/1.1" 200 -
+2025-12-03 18:37:51,647 - INFO -  * Detected change in 'E:\\Multilingual_Customer_Support\\src\\category_classifier.py', reloading
+2025-12-03 18:37:52,834 - INFO -  * Restarting with stat
+2025-12-03 18:38:04,672 - INFO - Initializing Support Pipeline...
+2025-12-03 18:38:04,672 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 18:38:14,841 - INFO - Translation model loaded successfully.
+2025-12-03 18:38:14,841 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 18:38:16,301 - INFO - Sentiment model loaded successfully.
+2025-12-03 18:38:16,301 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 18:38:16,302 - INFO - Pipeline initialized.
+2025-12-03 18:38:16,311 - WARNING -  * Debugger is active!
+2025-12-03 18:38:16,318 - INFO -  * Debugger PIN: 118-972-711
+2025-12-03 18:40:49,349 - INFO - Initializing Support Pipeline...
+2025-12-03 18:40:49,349 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 18:41:00,592 - INFO - Translation model loaded successfully.
+2025-12-03 18:41:00,592 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 18:41:02,305 - INFO - Sentiment model loaded successfully.
+2025-12-03 18:41:02,305 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 18:41:02,305 - INFO - Pipeline initialized.
+2025-12-03 18:41:02,346 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-03 18:41:02,347 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 18:41:02,351 - INFO -  * Restarting with stat
+2025-12-03 18:41:31,225 - INFO - Initializing Support Pipeline...
+2025-12-03 18:41:31,225 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 18:41:41,243 - INFO - Translation model loaded successfully.
+2025-12-03 18:41:41,243 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 18:41:42,946 - INFO - Sentiment model loaded successfully.
+2025-12-03 18:41:42,946 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 18:41:42,946 - INFO - Pipeline initialized.
+2025-12-03 18:41:42,962 - WARNING -  * Debugger is active!
+2025-12-03 18:41:42,971 - INFO -  * Debugger PIN: 118-972-711
+2025-12-03 18:41:42,997 - INFO - 127.0.0.1 - - [03/Dec/2025 18:41:42] "GET / HTTP/1.1" 200 -
+2025-12-03 18:41:44,362 - INFO - 127.0.0.1 - - [03/Dec/2025 18:41:44] "GET /history HTTP/1.1" 200 -
+2025-12-03 18:41:56,670 - INFO - Processing message from Guest...
+2025-12-03 18:41:57,480 - INFO - Detected language: es
+2025-12-03 18:41:57,515 - ERROR - Translation failed for text: Necesito ayuda con mi factura, el precio es incorrecto.: NllbTokenizerFast has no attribute lang_code_to_id
+2025-12-03 18:41:57,902 - INFO - Sentiment for 'Necesito ayuda con mi factura, el precio es incorrecto.': negative (confidence: 0.97)
+2025-12-03 18:41:57,902 - INFO - Classified 'Necesito ayuda con mi factura, el precio es incorrecto.' as general
+2025-12-03 18:41:57,912 - INFO - Results saved to data/results.json
+2025-12-03 18:41:57,931 - INFO - Results saved to data/results.csv
+2025-12-03 18:41:57,931 - INFO - 127.0.0.1 - - [03/Dec/2025 18:41:57] "POST /process HTTP/1.1" 200 -
+2025-12-03 18:41:57,991 - INFO - 127.0.0.1 - - [03/Dec/2025 18:41:57] "GET /history HTTP/1.1" 200 -
+2025-12-03 18:42:00,846 - INFO - Processing message from Guest...
+2025-12-03 18:42:00,856 - INFO - Detected language: es
+2025-12-03 18:42:00,863 - ERROR - Translation failed for text: Necesito ayuda con mi factura, el precio es incorrecto.: NllbTokenizerFast has no attribute lang_code_to_id
+2025-12-03 18:42:00,947 - INFO - Sentiment for 'Necesito ayuda con mi factura, el precio es incorrecto.': negative (confidence: 0.97)
+2025-12-03 18:42:00,947 - INFO - Classified 'Necesito ayuda con mi factura, el precio es incorrecto.' as general
+2025-12-03 18:42:00,957 - INFO - Results saved to data/results.json
+2025-12-03 18:42:00,965 - INFO - Results saved to data/results.csv
+2025-12-03 18:42:00,965 - INFO - 127.0.0.1 - - [03/Dec/2025 18:42:00] "POST /process HTTP/1.1" 200 -
+2025-12-03 18:42:01,015 - INFO - 127.0.0.1 - - [03/Dec/2025 18:42:01] "GET /history HTTP/1.1" 200 -
+2025-12-03 18:42:01,589 - INFO - Processing message from Guest...
+2025-12-03 18:42:01,601 - INFO - Detected language: es
+2025-12-03 18:42:01,601 - ERROR - Translation failed for text: Necesito ayuda con mi factura, el precio es incorrecto.: NllbTokenizerFast has no attribute lang_code_to_id
+2025-12-03 18:42:01,683 - INFO - Sentiment for 'Necesito ayuda con mi factura, el precio es incorrecto.': negative (confidence: 0.97)
+2025-12-03 18:42:01,683 - INFO - Classified 'Necesito ayuda con mi factura, el precio es incorrecto.' as general
+2025-12-03 18:42:01,691 - INFO - Results saved to data/results.json
+2025-12-03 18:42:01,699 - INFO - Results saved to data/results.csv
+2025-12-03 18:42:01,699 - INFO - 127.0.0.1 - - [03/Dec/2025 18:42:01] "POST /process HTTP/1.1" 200 -
+2025-12-03 18:42:01,750 - INFO - 127.0.0.1 - - [03/Dec/2025 18:42:01] "GET /history HTTP/1.1" 200 -
+2025-12-03 18:42:11,648 - INFO -  * Detected change in 'e:\\Multilingual_Customer_Support\\tests\\unicode_test.py', reloading
+2025-12-03 18:42:13,178 - INFO -  * Restarting with stat
+2025-12-03 18:42:32,583 - INFO - Initializing Support Pipeline...
+2025-12-03 18:42:32,583 - INFO - Loading translation model: facebook/nllb-200-distilled-600M...
+2025-12-03 18:42:42,393 - INFO - Translation model loaded successfully.
+2025-12-03 18:42:42,393 - INFO - Loading sentiment model: distilbert-base-uncased-finetuned-sst-2-english...
+2025-12-03 18:42:44,710 - INFO - Sentiment model loaded successfully.
+2025-12-03 18:42:44,710 - WARNING - OPENAI_API_KEY not found. Using fallback templates.
+2025-12-03 18:42:44,710 - INFO - Pipeline initialized.
+2025-12-03 18:42:44,723 - WARNING -  * Debugger is active!
+2025-12-03 18:42:44,727 - INFO -  * Debugger PIN: 118-972-711
+2025-12-03 18:43:15,850 - INFO - Processing message from Guest...
+2025-12-03 18:43:16,798 - INFO - Detected language: es
+2025-12-03 18:43:16,813 - ERROR - Translation failed for text: Necesito ayuda con mi factura, el precio es incorrecto.: NllbTokenizerFast has no attribute lang_code_to_id
+2025-12-03 18:43:17,157 - INFO - Sentiment for 'Necesito ayuda con mi factura, el precio es incorrecto.': negative (confidence: 0.97)
+2025-12-03 18:43:17,157 - INFO - Classified 'Necesito ayuda con mi factura, el precio es incorrecto.' as general
+2025-12-03 18:43:17,165 - INFO - Results saved to data/results.json
+2025-12-03 18:43:17,191 - INFO - Results saved to data/results.csv
+2025-12-03 18:43:17,191 - INFO - 127.0.0.1 - - [03/Dec/2025 18:43:17] "POST /process HTTP/1.1" 200 -
+2025-12-03 18:43:17,257 - INFO - 127.0.0.1 - - [03/Dec/2025 18:43:17] "GET /history HTTP/1.1" 200 -
